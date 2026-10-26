@@ -1,5 +1,5 @@
 [workspace]
-channels = ["knime", "conda-forge"]
+channels = ["knime/label/LTS-5-12", "knime", "conda-forge"]
 # knime-extension-bundling packs all four KNIME platforms and fails on a lockfile that lacks one.
 platforms = ["win-64", "linux-64", "osx-64", "osx-arm64"]
 
