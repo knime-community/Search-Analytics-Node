@@ -24,6 +24,7 @@ requests = "==2.34.2"
 [feature.build.dependencies]
 python = "*"
 knime-extension-bundling = "5.11.*"
+maven = "3.9.*" # tycho 4.0.7 in bundling 5.11 fails with maven 3.10
 
 [feature.debug.dependencies]
 debugpy = "*"

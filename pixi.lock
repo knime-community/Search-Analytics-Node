@@ -61,7 +61,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libxcb-1.17.0-hb83e432_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libzlib-1.3.2-h25fd6f3_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/markupsafe-3.0.4-py315h4aa9e2b_5.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/maven-3.10.2-ha4b6fd6_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/maven-3.9.16-ha770c72_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ncurses-6.6-hdb14827_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/networkx-3.7-pyhc364b38_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/openjdk-21.0.13.1-h1602c4f_2.conda
@@ -117,7 +117,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libsqlite-3.54.1-ha5db789_101.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/libzlib-1.3.2-hbb4bfdb_3.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/markupsafe-3.0.4-py315h0c08d44_5.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/maven-3.10.2-h6b4e3da_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/maven-3.9.16-h694c41f_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/ncurses-6.6-hcc0dc9a_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/networkx-3.7-pyhc364b38_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/openjdk-21.0.13.1-hf65eb98_2.conda
@@ -156,7 +156,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/libsqlite-3.54.1-h34a968b_101.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/libzlib-1.3.2-h8088a28_3.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/markupsafe-3.0.4-py315h0c34f12_5.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/maven-3.10.2-h754dc12_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/maven-3.9.16-hce30654_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/ncurses-6.6-he64c551_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/networkx-3.7-pyhc364b38_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/openjdk-21.0.13.1-h2da27d0_2.conda
@@ -196,7 +196,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/win-64/libssh2-1.11.1-h734d217_2.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/libzlib-1.3.2-hfd05255_3.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/markupsafe-3.0.4-py315h4c1998f_5.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/maven-3.10.2-h36c15f3_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/maven-3.9.16-h57928b3_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/networkx-3.7-pyhc364b38_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/openjdk-21.0.13.1-h18f690b_2.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/openssl-3.6.5-hf411b9b_0.conda
@@ -7832,48 +7832,42 @@ packages:
   license_family: BSD
   size: 30453
   timestamp: 1794823805524
-- conda: https://conda.anaconda.org/conda-forge/linux-64/maven-3.10.2-ha4b6fd6_0.conda
-  sha256: dc10c57e11ed8e5c2e6ad8de1670066d84dbfc4930801b9f789f60c6e0d0c6d8
-  md5: 3465503addc4f307f8d6c5500ce86712
+- conda: https://conda.anaconda.org/conda-forge/linux-64/maven-3.9.16-ha770c72_0.conda
+  sha256: 47251ad1bf1dd44ecc72f088ef12423af355eea717f92236708608b5809b3c61
+  md5: cd491ea029e8fa821899ce7a00610965
   depends:
-  - __glibc >=2.17,<3.0.a0
   - openjdk
   license: Apache-2.0
   license_family: APACHE
-  size: 9002447
-  timestamp: 1795450599844
-- conda: https://conda.anaconda.org/conda-forge/osx-64/maven-3.10.2-h6b4e3da_0.conda
-  sha256: 217b311f4e06c238f2667b19111c54257ac56be8243e566893ad92a2e6c79b64
-  md5: e73c7b5420919f1caf69721abc36db97
+  size: 8980240
+  timestamp: 1779063760404
+- conda: https://conda.anaconda.org/conda-forge/osx-64/maven-3.9.16-h694c41f_0.conda
+  sha256: 3e52ef54bf2e493de0ffb001facaae8853ec8a920b746ec0348e02b2c29028a9
+  md5: f0fb725fb03ecb858fd7127a934f58dc
   depends:
-  - __osx >=11.0
   - openjdk
   license: Apache-2.0
   license_family: APACHE
-  size: 9005806
-  timestamp: 1795450819132
-- conda: https://conda.anaconda.org/conda-forge/osx-arm64/maven-3.10.2-h754dc12_0.conda
-  sha256: 46a33188aec3888477f9a0fcffe1d1b0016ffb05c88e7cc844eb9ab4b4eb2047
-  md5: 3dd3d20da8c7c40d8c0ebf44a94b2dfe
+  size: 8983609
+  timestamp: 1779064118370
+- conda: https://conda.anaconda.org/conda-forge/osx-arm64/maven-3.9.16-hce30654_0.conda
+  sha256: a8bad490757f4c92b65087a0c633b5365e605f5e91c10288dd7e9c153aa2b639
+  md5: f9ecad22159f940e78d615c18ae6f8e3
   depends:
-  - __osx >=11.0
   - openjdk
   license: Apache-2.0
   license_family: APACHE
-  size: 9001651
-  timestamp: 1795450479475
-- conda: https://conda.anaconda.org/conda-forge/win-64/maven-3.10.2-h36c15f3_0.conda
-  sha256: 7026f07f267ee27427c3463af8a91c40b6ee818d85ec7b882d6bcc60feff85eb
-  md5: 520ca8a269063243fe22385d66c51aff
+  size: 8982470
+  timestamp: 1779064638335
+- conda: https://conda.anaconda.org/conda-forge/win-64/maven-3.9.16-h57928b3_0.conda
+  sha256: bed032ea3f31d46da14f6911ea7d201462fd706ee168cd6758058208644bc9f8
+  md5: 5c54ecd909414a7fd0d6f341c18bbd71
   depends:
   - openjdk
-  - ucrt >=10.0.20348.0
-  - vc >=14.5,<15
-  - vc14_runtime >=14.51.36247
   license: Apache-2.0
   license_family: APACHE
-  size: 9001486
-  timestamp: 1795450677039
+  size: 8982647
+  timestamp: 1779064019119
 - conda: https://conda.anaconda.org/conda-forge/win-64/mkl-2025.3.1-hac47afa_13.conda
   sha256: d0ec759eed591693d4b51d9e31f43e9ec701484a012b14f28f5d6fd75317f481
   md5: c058cdc8796d5eb260a1aef2cbb7fbbf
